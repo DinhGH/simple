@@ -1,0 +1,14 @@
+{
+  "name": "simple-js-filter-demo",
+  "version": "1.0.0",
+  "description": "Project JavaScript đơn giản gồm giao diện, API mock và logic filter 2 nhánh.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2"
+  }
+}

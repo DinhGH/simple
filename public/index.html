@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Product Filter</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">JAVASCRIPT DEMO</p>
+        <h1>Danh sách sản phẩm</h1>
+        <p class="subtitle">Dữ liệu được lấy từ API mock và lọc trực tiếp bằng JavaScript.</p>
+      </section>
+
+      <section class="panel" aria-label="Bộ lọc sản phẩm">
+        <label for="searchInput">Tìm sản phẩm</label>
+        <div class="filter-row">
+          <input id="searchInput" type="search" placeholder="Ví dụ: tai nghe hoặc phụ kiện" />
+          <button id="clearButton" type="button">Xóa bộ lọc</button>
+        </div>
+        <p id="filterStatus" class="filter-status">Đang tải dữ liệu...</p>
+      </section>
+
+      <section>
+        <div id="productList" class="product-grid" aria-live="polite"></div>
+        <p id="emptyState" class="empty-state" hidden>Không tìm thấy sản phẩm phù hợp.</p>
+        <p id="errorState" class="error-state" hidden>Không thể tải dữ liệu. Hãy kiểm tra server.</p>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

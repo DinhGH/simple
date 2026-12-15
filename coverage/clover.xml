@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1797321973361" clover="3.2.0">
+  <project timestamp="1797321973362" name="All files">
+    <metrics statements="34" coveredstatements="34" conditionals="4" coveredconditionals="4" methods="8" coveredmethods="8" elements="46" coveredelements="46" complexity="0" loc="34" ncloc="34" packages="1" files="1" classes="1"/>
+    <file name="app.js" path="F:\Capstone1\Project_Test\Simple\public\app.js">
+      <metrics statements="34" coveredstatements="34" conditionals="4" coveredconditionals="4" methods="8" coveredmethods="8"/>
+      <line num="1" count="6" type="stmt"/>
+      <line num="2" count="6" type="stmt"/>
+      <line num="3" count="6" type="stmt"/>
+      <line num="4" count="6" type="stmt"/>
+      <line num="5" count="6" type="stmt"/>
+      <line num="6" count="6" type="stmt"/>
+      <line num="8" count="6" type="stmt"/>
+      <line num="14" count="10" type="stmt"/>
+      <line num="16" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="17" count="6" type="stmt"/>
+      <line num="19" count="4" type="stmt"/>
+      <line num="20" count="12" type="stmt"/>
+      <line num="21" count="12" type="stmt"/>
+      <line num="27" count="22" type="stmt"/>
+      <line num="34" count="22" type="stmt"/>
+      <line num="43" count="10" type="stmt"/>
+      <line num="44" count="10" type="stmt"/>
+      <line num="48" count="10" type="stmt"/>
+      <line num="49" count="10" type="stmt"/>
+      <line num="53" count="6" type="stmt"/>
+      <line num="54" count="6" type="stmt"/>
+      <line num="55" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="57" count="4" type="stmt"/>
+      <line num="58" count="4" type="stmt"/>
+      <line num="59" count="4" type="stmt"/>
+      <line num="61" count="2" type="stmt"/>
+      <line num="62" count="2" type="stmt"/>
+      <line num="63" count="2" type="stmt"/>
+      <line num="67" count="6" type="stmt"/>
+      <line num="68" count="6" type="stmt"/>
+      <line num="69" count="1" type="stmt"/>
+      <line num="70" count="1" type="stmt"/>
+      <line num="71" count="1" type="stmt"/>
+      <line num="74" count="6" type="stmt"/>
+    </file>
+  </project>
+</coverage>
